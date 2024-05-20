@@ -13,7 +13,7 @@ JWT 사용 시나리오
 정보 교환(Information Exchange):
 JSON 웹 토큰은 당사자 간에 정보를 안전하게 전송하는 좋은 방법입니다. 예를 들어, JWT는 공개/개인 키 쌍을 사용하여 서명할 수 있기 때문에 발신자가 자신이 주장하는 사람인지 확인할 수 있습니다. 또한, 서명이 헤더와 페이로드를 사용하여 계산되므로 콘텐츠가 변조되지 않았음을 확인할 수 있습니다.
 
-Header : 타입 + 알고리즘 
+**Header** : 타입 + 알고리즘 
 ```json
 {
   "alg": "HS256",
@@ -21,7 +21,7 @@ Header : 타입 + 알고리즘
 }
 ```
 
-Payload : 
+**Payload **: 
 ```json
 {
   "sub": "1234567890",
@@ -37,7 +37,7 @@ Claim은 사용자에 대한 데이터를 이야기합니다. 그래서 발급�
 
 **서명된 토큰의 경우 이 정보는 변조로부터 보호되지만 누구나 읽을 수 있습니다. 암호화되지 않은 경우 JWT의 페이로드 또는 헤더 요소에 비밀 정보를 넣지 마세요.**
 
-Signature : 열람은 누구든지 가능하지만 서명은 위조가 불가능하다.
+**Signature **: 열람은 누구든지 가능하지만 서명은 위조가 불가능하다.
 
 For example if you want to use the HMAC SHA256 algorithm, the signature will be created in the following way:
 ```
@@ -55,4 +55,5 @@ HMACSHA256(
 Authorization: Bearer <token>
 ```
 
+<img src="https://github.com/tmdgus717/issue-tracker/assets/67327887/0be77186-8382-4724-a026-667ac2659e30" width="50%" height="50%">
 
