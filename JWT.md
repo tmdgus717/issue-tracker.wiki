@@ -57,3 +57,4 @@ Authorization: Bearer <token>
 
 <img src="https://github.com/tmdgus717/issue-tracker/assets/67327887/0be77186-8382-4724-a026-667ac2659e30" width="50%" height="50%">
 
+<a href= "https://github.com/jwtk/jjwt#quickstart">jwt 라이브러리 문서</a>
